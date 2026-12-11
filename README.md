@@ -18,5 +18,7 @@ Calculadora desktop desenvolvida em Python com interface gráfica utilizando a b
    ```bash
    python calculadora_python.py
 ```
+📸 Demonstração
+<img width="302" height="432" alt="image" src="https://github.com/user-attachments/assets/07ad4cf1-dddb-4999-ba9a-227db9c0da8c" />
 
 Com esse projeto pratiquei a criação de botões, eventos de clique e organização de layout no Tkinter
